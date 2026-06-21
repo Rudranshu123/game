@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Puzzle Game</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Math Puzzle Game</h1>
+
+        <div class="question" id="question">5 + 3 = ?</div>
+
+        <input type="number" id="answer" placeholder="Enter your answer">
+
+        <button onclick="checkAnswer()">Submit</button>
+
+        <div class="message" id="message"></div>
+
+        <div class="score">Score: <span id="score">0</span></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
